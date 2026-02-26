@@ -1,0 +1,22 @@
+{
+ "cards": [
+  {}
+ ],
+ "charts": [
+  {
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-02-14 16:42:30.763336",
+ "dashboard_name": "Property",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 1,
+ "is_standard": 1,
+ "modified": "2026-02-17 12:14:34.645046",
+ "modified_by": "Administrator",
+ "module": "Property",
+ "name": "Property",
+ "owner": "Administrator"
+}

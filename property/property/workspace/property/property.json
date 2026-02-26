@@ -1,0 +1,63 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"s6LSBKObmn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Property</span>\",\"col\":12}},{\"id\":\"hKxeD0fP-B\",\"type\":\"card\",\"data\":{\"card_name\":\"Short\",\"col\":4}}]",
+ "creation": "2026-02-19 09:05:44.531311",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "spacer",
+ "idx": 0,
+ "indicator_color": "orange",
+ "is_hidden": 0,
+ "label": "Property",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Short",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "List of Property",
+   "link_count": 0,
+   "link_to": "List of Property",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Demo Doc",
+   "link_count": 0,
+   "link_to": "Demo Doc",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-02-19 14:17:11.644853",
+ "modified_by": "Administrator",
+ "module": "Property",
+ "name": "Property",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "All"
+  }
+ ],
+ "sequence_id": 2.0,
+ "shortcuts": [],
+ "title": "Property"
+}

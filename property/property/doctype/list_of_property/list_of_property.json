@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Prop-ID-.###",
+ "creation": "2026-02-17 13:36:42.001789",
+ "description": "List of Property",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "list_of_property_section",
+  "property_name",
+  "property_address",
+  "column_break_xwru",
+  "property_type",
+  "number_of_unit",
+  "unit_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "list_of_property_section",
+   "fieldtype": "Section Break",
+   "label": "List of Property"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "property_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Property Name",
+   "reqd": 1
+  },
+  {
+   "default": "put the property address here",
+   "fieldname": "property_address",
+   "fieldtype": "Text",
+   "label": "Address of Property"
+  },
+  {
+   "fieldname": "column_break_xwru",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Residential",
+   "fieldname": "property_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Property Type",
+   "options": "Commercial\nResidential"
+  },
+  {
+   "fieldname": "number_of_unit",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Number of Unit"
+  },
+  {
+   "default": "Vaccant",
+   "fieldname": "unit_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Occupied\nVaccant",
+   "sort_options": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-18 12:19:41.853215",
+ "modified_by": "Administrator",
+ "module": "Property",
+ "name": "List of Property",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Workspace Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
